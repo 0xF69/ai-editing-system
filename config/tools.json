@@ -1,0 +1,58 @@
+[
+  {
+    "id": "rea-video",
+    "name": "rea-video",
+    "role": "参考片逐镜逆向，提取切点、镜长与转场",
+    "url": "https://github.com/JuneYaooo/rea-video",
+    "status": "已接入本地逐镜拆解",
+    "next": "在「参考片与知识库」查看分镜、画面机位、制作报告和待复核项。"
+  },
+  {
+    "id": "openstoryline",
+    "name": "FireRed-OpenStoryline",
+    "role": "多素材理解、脚本与剪辑编排候选",
+    "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+    "status": "待接入验证",
+    "next": "隔离部署，用同一批素材验证片段选择、导出和指定时间段修改"
+  },
+  {
+    "id": "narratoai",
+    "name": "NarratoAI",
+    "role": "解说视频制作候选",
+    "url": "https://github.com/linyqh/NarratoAI",
+    "status": "待接入验证",
+    "next": "验证解说脚本、配音、字幕和实际画面的一致性"
+  },
+  {
+    "id": "moneyprinterturbo",
+    "name": "MoneyPrinterTurbo",
+    "role": "主题驱动的素材成片流程候选",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "status": "待接入验证",
+    "next": "验证仅使用指定本地素材时的匹配、制作和批量调用"
+  },
+  {
+    "id": "funclip",
+    "name": "FunClip",
+    "role": "口播转写、按文字或说话人选片候选",
+    "url": "https://github.com/modelscope/FunClip",
+    "status": "待接入验证",
+    "next": "验证中文转写、片段时间戳及原声裁切"
+  },
+  {
+    "id": "remotion",
+    "name": "Remotion",
+    "role": "画面布局、字幕动效和模板渲染候选",
+    "url": "https://www.remotion.dev/docs/render",
+    "status": "待接入验证",
+    "next": "制作 9:16 样片，检查字幕、音画同步和实际渲染资源占用"
+  },
+  {
+    "id": "ffmpeg",
+    "name": "FFmpeg / ffprobe",
+    "role": "媒体信息读取、预处理与剪辑导出",
+    "url": "https://www.ffmpeg.org/documentation.html",
+    "status": "待检测",
+    "next": "两类内部样片已验证导出和技术复审；持续渲染与 GPU 产能待测。"
+  }
+]

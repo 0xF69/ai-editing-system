@@ -1,0 +1,57 @@
+{
+  "files": [
+    "task-42-fe000a0b.mp4",
+    "task-43-4246ba0d.mp4"
+  ],
+  "tasks": [
+    {
+      "id": 43,
+      "preview": "task-43-4246ba0d.mp4",
+      "frames": 189,
+      "ocr": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "assets": [
+        41,
+        42
+      ],
+      "history": [
+        "版本/工作台任务 43 rendering 88ff2d1da1ca",
+        "版本/工作台任务 43 sample 8ffd1af87d2f"
+      ]
+    },
+    {
+      "id": 42,
+      "preview": "task-42-fe000a0b.mp4",
+      "frames": 167,
+      "ocr": [
+        [
+          5,
+          5
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "assets": [
+        42,
+        41
+      ],
+      "history": [
+        "版本/工作台任务 42 rendering cce17851d64f",
+        "版本/工作台任务 42 sample 0df810bf8cc3"
+      ]
+    }
+  ],
+  "page_errors": [],
+  "accepted_reference_shots": 35,
+  "upstream_reference_shots": 42
+}

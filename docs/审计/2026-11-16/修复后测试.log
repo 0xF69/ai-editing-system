@@ -1,0 +1,64 @@
+test_http_validation_and_honest_task_status (test_app.WorkspaceTests.test_http_validation_and_honest_task_status) ... 127.0.0.1 - - [16/Nov/2026 19:31:02] "POST /api/tasks HTTP/1.1" 400 -
+127.0.0.1 - - [16/Nov/2026 19:31:02] "POST /api/tasks HTTP/1.1" 400 -
+127.0.0.1 - - [16/Nov/2026 19:31:02] "POST /api/tasks HTTP/1.1" 400 -
+127.0.0.1 - - [16/Nov/2026 19:31:02] "POST /api/tasks HTTP/1.1" 403 -
+127.0.0.1 - - [16/Nov/2026 19:31:02] "POST /api/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [16/Nov/2026 19:31:02] "POST /api/models HTTP/1.1" 201 -
+127.0.0.1 - - [16/Nov/2026 19:31:02] "POST /api/models HTTP/1.1" 400 -
+ok
+test_missing_folder_is_recoverable_error (test_app.WorkspaceTests.test_missing_folder_is_recoverable_error) ... ok
+test_pending_work_resumes (test_app.WorkspaceTests.test_pending_work_resumes) ... ok
+test_scan_preserves_success_and_rejects_broken_media (test_app.WorkspaceTests.test_scan_preserves_success_and_rejects_broken_media) ... ok
+test_index_search_reads_no_markdown_and_refresh_picks_up_change (test_knowledge.KnowledgeTests.test_index_search_reads_no_markdown_and_refresh_picks_up_change) ... ok
+test_many_tasks_share_one_template_revision (test_knowledge.KnowledgeTests.test_many_tasks_share_one_template_revision) ... ok
+test_recipe_changes_reach_rendered_script (test_knowledge.KnowledgeTests.test_recipe_changes_reach_rendered_script) ... ok
+test_rejects_foreign_lead_wrong_note_folder_or_conflicting_reference (test_knowledge.KnowledgeTests.test_rejects_foreign_lead_wrong_note_folder_or_conflicting_reference) ... ok
+test_retry_preserves_human_edits_and_frozen_template (test_knowledge.KnowledgeTests.test_retry_preserves_human_edits_and_frozen_template) ... ok
+test_add_missing_time_once_and_recalculate (test_production.Pilot.test_add_missing_time_once_and_recalculate) ... ok
+test_continuous_audio_sources_are_frozen_per_version (test_production.Pilot.test_continuous_audio_sources_are_frozen_per_version) ... ok
+test_reject_invalid_times (test_production.Pilot.test_reject_invalid_times) ... ok
+test_stage_and_version_history (test_production.Pilot.test_stage_and_version_history) ... ok
+test_tampering_and_stale_sources (test_production.Pilot.test_tampering_and_stale_sources) ... ok
+test_each_negative_needs_an_in_shot_issue_and_cannot_pass (test_production_autoreview.ReviewProtocol.test_each_negative_needs_an_in_shot_issue_and_cannot_pass) ... ok
+test_missing_evidence_invalid_role_and_bad_timestamps (test_production_autoreview.ReviewProtocol.test_missing_evidence_invalid_role_and_bad_timestamps) ... ok
+test_partial_and_uncompared_responses (test_production_autoreview.ReviewProtocol.test_partial_and_uncompared_responses) ... ok
+test_repeated_action_needs_reference_and_new_visible_detail (test_production_autoreview.ReviewProtocol.test_repeated_action_needs_reference_and_new_visible_detail) ... ok
+test_video_request_and_commit (test_production_autoreview.ReviewProtocol.test_video_request_and_commit) ... 127.0.0.1 - - [16/Nov/2026 19:31:03] "POST /v1beta/models/video-test:generateContent HTTP/1.1" 200 -
+ok
+test_bad_segments (test_production_inventory.Inventory.test_bad_segments) ... ok
+test_cache_keeps_visuals_but_refreshes_rights (test_production_inventory.Inventory.test_cache_keeps_visuals_but_refreshes_rights) ... ok
+test_automatic_plan_requires_each_reason (test_production_planner.EditorialPlan.test_automatic_plan_requires_each_reason) ... ok
+test_automatic_reasons_stay_with_the_selected_source_and_range (test_production_planner.EditorialPlan.test_automatic_reasons_stay_with_the_selected_source_and_range) ... ok
+test_continuous_track_selections_reference_inventory (test_production_planner.EditorialPlan.test_continuous_track_selections_reference_inventory) ... ok
+test_manual_legacy_plan_can_omit_all_reasons (test_production_planner.EditorialPlan.test_manual_legacy_plan_can_omit_all_reasons) ... ok
+test_numbered_reference_comparison_preserves_the_frozen_words (test_production_planner.EditorialPlan.test_numbered_reference_comparison_preserves_the_frozen_words) ... ok
+test_overlapping_selected_intervals_rejected_for_copied_and_same_files (test_production_planner.EditorialPlan.test_overlapping_selected_intervals_rejected_for_copied_and_same_files) ... ok
+test_visual_voice_music_and_text_can_come_from_separate_sources (test_production_planner.SourceSelection.test_visual_voice_music_and_text_can_come_from_separate_sources) ... ok
+test_global_voice_and_music_continue_across_picture_cut (test_production_render.ProductionRenderTest.test_global_voice_and_music_continue_across_picture_cut) ... ok
+test_independent_music_voice_trims_and_picture (test_production_render.ProductionRenderTest.test_independent_music_voice_trims_and_picture) ... ok
+test_phone_rotation_with_old_landscape_index (test_production_render.ProductionRenderTest.test_phone_rotation_with_old_landscape_index) ... ok
+test_reject_unlicensed_or_replaced_source (test_production_render.ProductionRenderTest.test_reject_unlicensed_or_replaced_source) ... ok
+test_two_cuts_with_narration_and_captions (test_production_render.ProductionRenderTest.test_two_cuts_with_narration_and_captions) ... ok
+test_fourth_review_after_restart_holds_item_and_queue_continues (test_production_workflow.Workflow.test_fourth_review_after_restart_holds_item_and_queue_continues) ... ok
+test_model_rate_limit_and_invalid_media_have_different_scope (test_production_workflow.Workflow.test_model_rate_limit_and_invalid_media_have_different_scope) ... /opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 429: 'rate'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 413: 'large'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_older_duplicate_is_detected_and_compared (test_production_workflow.Workflow.test_older_duplicate_is_detected_and_compared) ... ok
+test_ordinary_batch_does_not_depend_on_pilot_and_candidate_must_match (test_production_workflow.Workflow.test_ordinary_batch_does_not_depend_on_pilot_and_candidate_must_match) ... ok
+test_restart_only_resumes_recorded_running_batch (test_production_workflow.Workflow.test_restart_only_resumes_recorded_running_batch) ... ok
+test_shared_failure_leaves_other_items_queued (test_production_workflow.Workflow.test_shared_failure_leaves_other_items_queued) ... ok
+test_short_requires_prior_opt_in_and_cannot_be_reclassified_after_export (test_production_workflow.Workflow.test_short_requires_prior_opt_in_and_cannot_be_reclassified_after_export) ... ok
+test_two_differences_required_for_each_prior_version (test_production_workflow.Workflow.test_two_differences_required_for_each_prior_version) ... ok
+test_search_hits_keep_video_links_only (test_ranked_samples.RankedSamplesTests.test_search_hits_keep_video_links_only) ... ok
+test_two_verified_sources_choose_the_ranked_series (test_ranked_samples.RankedSamplesTests.test_two_verified_sources_choose_the_ranked_series) ... ok
+test_variants_reuploads_and_single_creator_rejected (test_ranked_samples.RankedSamplesTests.test_variants_reuploads_and_single_creator_rejected) ... ok
+test_cache_and_unchanged_report (test_transcribe_reference.ReferenceTranscript.test_cache_and_unchanged_report) ... ok
+test_changed_source_during_recognition_does_not_publish (test_transcribe_reference.ReferenceTranscript.test_changed_source_during_recognition_does_not_publish) ... ok
+test_old_reference_transcript_uses_no_asr (test_transcribe_reference.ReferenceTranscript.test_old_reference_transcript_uses_no_asr) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 8.161s
+
+OK

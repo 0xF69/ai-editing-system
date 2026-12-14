@@ -1,0 +1,24 @@
+{
+  "scope": "本机合成元数据；未解码视频、未调用模型，不代表日产能",
+  "assets_inserted": 300000,
+  "batches": 300,
+  "notes_on_disk": 10000,
+  "first_index_seconds": 1.17,
+  "unchanged_rescan_seconds": 0.08,
+  "home": {
+    "n": 40,
+    "median_ms": 0.69,
+    "p95_ms": 0.92
+  },
+  "knowledge_find": {
+    "n": 40,
+    "median_ms": 5.64,
+    "p95_ms": 6.31
+  },
+  "next_ready": {
+    "n": 40,
+    "median_ms": 0.0,
+    "p95_ms": 0.01
+  },
+  "db_mib": 41.51
+}

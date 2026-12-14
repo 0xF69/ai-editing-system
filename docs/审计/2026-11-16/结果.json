@@ -1,0 +1,127 @@
+{
+  "adversarial": {
+    "candidate_link": [
+      "月亮椅",
+      "水壶"
+    ],
+    "frozen": {
+      "references": 0,
+      "templates": 0,
+      "speech_examples": 0
+    },
+    "retry": [
+      3,
+      3
+    ],
+    "final_status": "rework",
+    "queue": {
+      "hold": 1,
+      "waiting": 9
+    },
+    "batch_state": "waiting",
+    "previous": {
+      "available": [
+        1,
+        2,
+        3
+      ],
+      "sent": [
+        3,
+        2
+      ]
+    },
+    "summary_passed": 3
+  },
+  "e2e": {
+    "calls": [
+      "/chat/completions",
+      "/v1beta/models/fake:generateContent",
+      "/chat/completions",
+      "/v1beta/models/fake:generateContent"
+    ],
+    "reviews": [
+      "rework",
+      "pass"
+    ],
+    "duration": "1.000000",
+    "full_decode": true,
+    "download_verified": true
+  },
+  "browser": {
+    "browser": "Chrome",
+    "imported_file_after_reload": "fixture.mp4",
+    "library_count": 3,
+    "download_http": [
+      404,
+      200,
+      200
+    ],
+    "page_errors": []
+  },
+  "benchmark": {
+    "scope": "本机合成元数据；未解码视频、未调用模型，不代表日产能",
+    "assets_inserted": 300000,
+    "batches": 300,
+    "notes_on_disk": 10000,
+    "first_index_seconds": 1.18,
+    "unchanged_rescan_seconds": 0.12,
+    "home": {
+      "n": 40,
+      "median_ms": 0.72,
+      "p95_ms": 1.15
+    },
+    "knowledge_find": {
+      "n": 40,
+      "median_ms": 6.8,
+      "p95_ms": 8.79
+    },
+    "next_ready": {
+      "n": 40,
+      "median_ms": 0.0,
+      "p95_ms": 0.01
+    },
+    "db_mib": 41.57
+  },
+  "production_readonly_snapshot": {
+    "stage": 1,
+    "product": "月亮椅",
+    "target": 10,
+    "status_counts": {
+      "waiting": 10
+    },
+    "registered_renders": 0,
+    "reviews": 0,
+    "model_configs": 0
+  },
+  "code_sha256": {
+    "app.py": "c00f8238c8cfaf10ba9392ef37c56c94c513435ee01f4e799ef58edc7030c0fe",
+    "candidates.py": "ea5183cdb0e0e7effa69f8dce0546a847b59a99608019cbee0b356bc823628e0",
+    "jacket_workflow.py": "48104b30e4958c16dddc65ffe5f9472a5123a731c7728f9a216a0c52baba74ce",
+    "knowledge.py": "49f67ff621bb39cbc567df45bcd18e54f5a0deee90b19f75b5f330f1f6a92a28",
+    "product_source.py": "f68a421b9df5e5469a0548e672b38cd633cddf5bc93cfe0094fb6db0c39a5db5",
+    "production.py": "8500888d35db3ce549cda04118074c71b89a391f959e7005ced94da159f8f233",
+    "production_autoreview.py": "bcd5cda581a82de1eabc665349150432092b45f62da50e929e0daa0b981be32a",
+    "production_inventory.py": "45d33ee8854e632542025d270886ad262cff9344084d584c4462598fc30df3d9",
+    "production_notes.py": "67425230fafae6690299f1cf1282cdb41739197bf91fed98b695b932bbc22e58",
+    "production_planner.py": "d414da6c4ec2fe941df481ec6acae9358749d959c4e657391236b9ff540d214b",
+    "production_render.py": "645eb96053b677d4fe44c53db856717db587c71b7198c016fbddf6839cafa98b",
+    "ranked_samples.py": "85f28deebab56289d565a9a49d7367e4ece655abdb1f177f14763d2b4f5e4f0d",
+    "reference_library.py": "b31071723bce015076fcc8fb84a443ce867ab2d150dcf01bdca6484a63dfe228",
+    "render_review.py": "8746f4aa2acfe6ec441bf2564e2f97e59f44c66114fd2f7f07ac54aa5ef70ea5",
+    "sample_render.py": "83c9604b19aa067cc2addd02c9e858f1484896472697d75eb5bfb7109ca9656d",
+    "source_search.py": "d73a3d56c7e2f58b57955c289ada618fc1e6a4879aab27a65ff7047858f743c9",
+    "static/index.html": "fc039f2c8c8d797840ba676554dee3aea2f600cc3801a51a4f6f74347471e1bc",
+    "static/knowledge.js": "9cca9677463f196ce7d7aa5f150b8f1d64b631021080a07c2134d424aed4b179",
+    "static/production.js": "df08d1b57be3aa3d1e5aec10b2b181b07a33c90e46844b71c652bf25b07a545f",
+    "tests/test_app.py": "eeda1e159ff1e2509dad6ad90e166357409186f288fedc081b7bcf7e6e0d62bd",
+    "tests/test_knowledge.py": "7a7522db8c594866c311925385c7887d5a2c3c51e7147deb6a5c707dcf76bcd5",
+    "tests/test_production.py": "39f5ee2dc2f2634762d98d7edd89517fc4355c387a0e35ee5614f1b6708985c4",
+    "tests/test_production_autoreview.py": "58068782633b81a57db27164c3574cd751acf4bdfcf75b60ddd0f0a1ef7ed3b6",
+    "tests/test_production_inventory.py": "c23ff85f099fc989e34af7fff1be6749573c458859f461a46a174d530fec896a",
+    "tests/test_production_planner.py": "b632554a9428d8147d099be0123b2328d9c0e5c71a28c19cc8cdad1d8777d262",
+    "tests/test_production_render.py": "88138d4403e774ed2ded75d21c24bcb441a0fcd6d367e7dfb0f53e712ea09c3f",
+    "tests/test_ranked_samples.py": "715d2c74ae85a3b81af19baf2249041e80c548f60eaf2cf102cc14d26a08d6db",
+    "tests/test_transcribe_reference.py": "59d4392b426c60ba13ea8f915e7ca2f518e5825033d008baa5c0a033449af09c",
+    "visual_selection.py": "0dd6ab0d3d97110c9f2ef65e2bd83f9792b03681e64fd0df0922fbde8fd57b11"
+  }
+}

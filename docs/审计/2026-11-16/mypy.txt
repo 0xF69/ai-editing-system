@@ -1,0 +1,36 @@
+production_render.py:107: error: Unsupported operand types for <= ("int" and "None")  [operator]
+production_render.py:107: note: Right operand is of type "Any | None"
+production_render.py:107: error: Unsupported left operand type for < ("None")  [operator]
+production_render.py:107: note: Both left and right operands are unions
+production_render.py:129: error: Unsupported operand types for > ("int" and "None")  [operator]
+production_render.py:129: note: Left operand is of type "Any | None"
+production_render.py:129: error: Argument 1 to "isfinite" has incompatible type "Any | None"; expected "SupportsFloat | SupportsIndex"  [arg-type]
+production_render.py:131: error: Unsupported left operand type for - ("None")  [operator]
+production_render.py:131: note: Both left and right operands are unions
+production_render.py:138: error: Unsupported operand types for > ("float" and "None")  [operator]
+production_render.py:138: note: Left operand is of type "Any | None"
+production_render.py:151: error: Need type annotation for "sounds" (hint: "sounds: dict[<type>, <type>] = ...")  [var-annotated]
+production_render.py:348: error: Item "None" of "Any | None" has no attribute "generate"  [union-attr]
+production_render.py:350: error: Item "None" of "Any | None" has no attribute "generate"  [union-attr]
+production.py:156: error: Need type annotation for "video"  [var-annotated]
+production_autoreview.py:118: error: Need type annotation for "seen" (hint: "seen: dict[<type>, <type>] = ...")  [var-annotated]
+production_inventory.py:84: error: Unsupported operand types for <= ("int" and "None")  [operator]
+production_inventory.py:84: note: Right operand is of type "Any | None"
+production_inventory.py:84: error: Unsupported left operand type for < ("None")  [operator]
+production_inventory.py:84: note: Both left and right operands are unions
+production_planner.py:127: error: Incompatible types in assignment (expression has type "list[Never]", variable has type "Callable[[Any, Any, Any], Any]")  [assignment]
+production_planner.py:128: error: Need type annotation for "source_ranges" (hint: "source_ranges: dict[<type>, <type>] = ...")  [var-annotated]
+production_planner.py:146: error: Argument 1 to "len" has incompatible type "Callable[[Any, Any, Any], Any]"; expected "Sized"  [arg-type]
+production_planner.py:149: error: Argument 1 to "len" has incompatible type "Callable[[Any, Any, Any], Any]"; expected "Sized"  [arg-type]
+production_planner.py:170: error: Argument 1 to "len" has incompatible type "Callable[[Any, Any, Any], Any]"; expected "Sized"  [arg-type]
+production_planner.py:191: error: "Callable[[Any, Any, Any], Any]" has no attribute "append"  [attr-defined]
+production_planner.py:197: error: "Callable[[Any, Any, Any], Any]" has no attribute "__iter__" (not iterable)  [attr-defined]
+app.py:287: error: Need type annotation for "versions" (hint: "versions: list[<type>] = ...")  [var-annotated]
+app.py:370: error: "BaseServer" has no attribute "server_port"  [attr-defined]
+app.py:543: error: Incompatible types in assignment (expression has type "str", variable has type "int")  [assignment]
+app.py:544: error: "int" has no attribute "isascii"  [attr-defined]
+app.py:544: error: "int" has no attribute "isdigit"  [attr-defined]
+app.py:550: error: Incompatible types in assignment (expression has type "str", variable has type "int")  [assignment]
+app.py:551: error: "int" has no attribute "isascii"  [attr-defined]
+app.py:551: error: "int" has no attribute "isdigit"  [attr-defined]
+Found 28 errors in 6 files (checked 7 source files)
